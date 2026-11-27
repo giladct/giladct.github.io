@@ -1,0 +1,19 @@
+# giladct.github.io
+
+> Personal site of an Israeli developer: apps and data projects.
+
+## לימוד קריאה בעברית (Learn to Read Hebrew)
+
+A free Hebrew reading app for first graders (ages about 5-8), for Android and iPhone/iPad.
+Children build words from syllables with niqqud (vowel marks), hear every syllable and word read aloud,
+and move through 20 graded stages: vowel-by-vowel word building (kamatz and patach, chirik, cholam,
+tzere and segol, shuruk and kubutz, word pairs), syllable matching, careful-reading stages, sentence
+ordering, memory games, syllable crosswords, a picture puzzle and two dress-up dolls where the child
+reads the clothing word. All stages are open with no subscription or purchases, no sign-up, and it works offline.
+Formerly named "לימוד קריאה לכיתה א'". Page last updated 27.11.2026.
+
+- [App page (Hebrew)](https://giladct.github.io/hebrew-spelling/)
+- [Google Play](https://play.google.com/store/apps/details?id=hebrew_spelling.myapp)
+- [App Store](https://apps.apple.com/app/id6812645731)
+- [Support](https://giladct.github.io/hebrew-spelling-support.html)
+- [Privacy policy](https://giladct.github.io/hebrew-spelling-privacy.html)
